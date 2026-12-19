@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анна Соколова — мастер маникюра и педикюра</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top">
+        <div class="wrap top-row">
+            <div>
+                <a href="#" class="brand">Анна Соколова</a>
+                <span class="sub">Частный мастер • Кабинет на ул. Московской, 42</span>
+            </div>
+            <nav class="nav">
+                <a href="#price">Прайс и время</a>
+                <a href="#rules">Как принимаю</a>
+                <a href="#where">Адрес и запись</a>
+            </nav>
+            <a href="tel:+79005553322" class="tel">+7 (900) 555-33-22</a>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <section class="hero">
+            <div class="hero-main">
+                <div class="note-tag">Новым клиентам — скидка 200 ₽ на первый визит</div>
+                <h1>Аккуратный маникюр с укреплением за 1,5 часа — без порезов, отслоек и толстых «пирожков»</h1>
+                <p class="lead">Работаю в отдельном светлом кабинете, не на дому. Делаю тонкое, прочное покрытие, которое спокойно носится 3–4 недели. Снятие моей и чужой работы перед новым покрытием — бесплатно.</p>
+                <div class="hero-btns">
+                    <a href="#price" class="btn btn-accent">Посчитать стоимость и время</a>
+                    <a href="https://t.me" target="_blank" class="btn btn-border">Узнать свободные окошки</a>
+                </div>
+            </div>
+            <div class="hero-side">
+                <h3>Коротко о работе:</h3>
+                <ul class="facts">
+                    <li><b>Стерилизация по СанПиН:</b> сухожар ГП-10, индикатор и вскрытие крафт-пакета строго при вас.</li>
+                    <li><b>Одноразовые расходники:</b> пилку и апельсиновую палочку после процедуры отдаю вам или выбрасываю.</li>
+                    <li><b>Ремонт 1–2 ногтей:</b> если что-то скололось в первые 14 дней — переделаю бесплатно.</li>
+                    <li><b>Комфорт:</b> включаю ваш фильм на планшете, угощаю зерновым кофе или травяным чаем.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="price" class="block">
+            <h2>Прайс-лист и расчёт времени визита</h2>
+            <p class="block-sub">Отметьте нужные услуги — калькулятор сразу покажет сумму и сколько времени заложить на визит</p>
+
+            <div class="filter-bar">
+                <button class="f-btn active" data-cat="all">Все услуги</button>
+                <button class="f-btn" data-cat="nails">Маникюр</button>
+                <button class="f-btn" data-cat="pedi">Педикюр</button>
+                <button class="f-btn" data-cat="brows">Брови</button>
+            </div>
+
+            <div class="calc-grid">
+                <div class="list-box">
+                    <label class="item-row" data-cat="nails">
+                        <input type="checkbox" class="srv" data-price="1600" data-min="90">
+                        <div class="item-text">
+                            <b>Комби-маникюр + укрепление базой/гелем + цвет</b>
+                            <span>Снятие старого покрытия и ремонт 1 ногтя уже входят в цену • 1 ч 30 мин</span>
+                        </div>
+                        <span class="item-cost">1 600 ₽</span>
+                    </label>
+
+                    <label class="item-row" data-cat="nails">
+                        <input type="checkbox" class="srv" data-price="900" data-min="45">
+                        <div class="item-text">
+                            <b>Чистый маникюр без покрытия (с лечебным лаком или маслом)</b>
+                            <span>Аккуратная кутикула и ровная форма • 45 мин</span>
+                        </div>
+                        <span class="item-cost">900 ₽</span>
+                    </label>
+
+                    <label class="item-row" data-cat="nails">
+                        <input type="checkbox" class="srv" data-price="300" data-min="20">
+                        <div class="item-text">
+                            <b>Френч, втирка или лёгкий дизайн на все ногти</b>
+                            <span>Добавляется к основному комплексу • +20 мин</span>
+                        </div>
+                        <span class="item-cost">300 ₽</span>
+                    </label>
+
+                    <label class="item-row" data-cat="nails">
+                        <input type="checkbox" class="srv" data-price="2300" data-min="135">
+                        <div class="item-text">
+                            <b>Наращивание на верхние формы + однотонное покрытие</b>
+                            <span>Средняя длина (квадрат, миндаль, овал) • 2 ч 15 мин</span>
+                        </div>
+                        <span class="item-cost">2 300 ₽</span>
+                    </label>
+
+                    <label class="item-row" data-cat="pedi">
+                        <input type="checkbox" class="srv" data-price="2000" data-min="80">
+                        <div class="item-text">
+                            <b>Педикюр полностью (обработка стоп дисками + пальчики с гель-лаком)</b>
+                            <span>Работаю в удобном кресле-реклайнере • 1 ч 20 мин</span>
+                        </div>
+                        <span class="item-cost">2 000 ₽</span>
+                    </label>
+
+                    <label class="item-row" data-cat="pedi">
+                        <input type="checkbox" class="srv" data-price="1500" data-min="55">
+                        <div class="item-text">
+                            <b>Экспресс-педикюр (только пальчики + покрытие гель-лаком)</b>
+                            <span>Без обработки пяток • 55 мин</span>
+                        </div>
+                        <span class="item-cost">1 500 ₽</span>
+                    </label>
+
+                    <label class="item-row" data-cat="brows">
+                        <input type="checkbox" class="srv" data-price="1000" data-min="40">
+                        <div class="item-text">
+                            <b>Коррекция и окрашивание бровей (краска или хна)</b>
+                            <span>Подбираю естественный оттенок без тёмных «графитовых» полос • 40 мин</span>
+                        </div>
+                        <span class="item-cost">1 000 ₽</span>
+                    </label>
+                </div>
+
+                <aside class="total-card">
+                    <div class="t-head">Ваш визит:</div>
+                    <div class="t-money"><span id="sumPrice">0</span> ₽</div>
+                    <div class="t-time">Занять времени: <b id="sumTime">0 мин</b></div>
+                    <p class="t-hint">Если делаете маникюр впервые у меня — вычтем 200 ₽ из итоговой суммы на месте.</p>
+                    <a href="https://t.me" target="_blank" class="btn btn-accent wide">Спросить окошко в Telegram</a>
+                </aside>
+            </div>
+        </section>
+
+        <section id="rules" class="block">
+            <h2>Памятка перед записью</h2>
+            <div class="memo-list">
+                <div class="memo-item">
+                    <strong>Если задерживаетесь.</strong>
+                    <span>Пожалуйста, предупредите заранее. При опоздании больше чем на 15 минут смогу сделать только однотонное покрытие без сложного дизайна, чтобы не сдвигать следующего клиента.</span>
+                </div>
+                <div class="memo-item">
+                    <strong>Оплата после процедуры.</strong>
+                    <span>Никаких предоплат за запись не беру. Оплатить можно переводом по СБП или наличными после того, как примете работу.</span>
+                </div>
+                <div class="memo-item">
+                    <strong>Если планов поменялись.</strong>
+                    <span>Напишите хотя бы за 3–4 часа до визита, чтобы я успела предложить это время девочкам из листа ожидания.</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="where" class="where-row">
+            <div>
+                <h2>Адрес кабинета</h2>
+                <p class="addr">ул. Московская, 42, офис 305 (3 этаж, вход со стороны сквера, домофон 305)</p>
+                <p class="work">Принимаю с 09:30 до 20:30 по предварительной записи</p>
+            </div>
+            <div class="mess-btns">
+                <a href="https://t.me" target="_blank" class="btn btn-tg">Написать в Telegram</a>
+                <a href="https://wa.me" target="_blank" class="btn btn-wa">Написать в WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap foot-row">
+            <span>Анна Соколова • Маникюр и педикюр</span>
+            <span>+7 (900) 555-33-22</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
